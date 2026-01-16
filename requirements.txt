@@ -1,0 +1,6 @@
+# Core dependencies for quantitative finance calculations
+numpy>=2.4.0,<3.0.0
+scipy>=1.17.0,<2.0.0
+
+# Development/Testing dependencies (optional)
+# matplotlib>=3.10.0,<4.0.0  # Currently imported but not used

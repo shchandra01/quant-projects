@@ -1,0 +1,16 @@
+# Development and testing dependencies
+-r requirements.txt
+
+# Testing
+pytest>=8.0.0,<9.0.0
+
+# Optional: Visualization (only if plotting features are needed)
+# matplotlib>=3.10.0,<4.0.0
+
+# Code quality
+# black>=24.0.0
+# flake8>=7.0.0
+# mypy>=1.8.0
+
+# Security scanning
+# pip-audit>=2.10.0
